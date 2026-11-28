@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canlı Kayıt Formu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Canlı Kayıt Formu</h1>
+        <form id="kayitForm">
+
+    <label>Ad Soyad:</label>
+    <input type="text" id="adSoyad" placeholder="Adınızı ve soyadınızı girin">
+
+    <label>E-posta:</label>
+    <input type="email" id="email" placeholder="E-posta adresinizi girin">
+
+    <label>Şifre:</label>
+    <input type="password" id="sifre" placeholder="Şifrenizi girin">
+
+    <label>Şifre Tekrar:</label>
+    <input type="password" id="sifreTekrar" placeholder="Şifrenizi tekrar girin">
+
+    <label>Cinsiyet:</label>
+
+<div>
+    <input type="radio" name="cinsiyet" value="Kadın">
+    Kadın
+
+    <input type="radio" name="cinsiyet" value="Erkek">
+    Erkek
+</div>
+    <label>
+        <input type="checkbox" id="kosullar">
+        Kullanım şartlarını kabul ediyorum.
+    </label>
+
+    <button type="submit">Kayıt Ol</button>
+
+    
+
+</form>
+
+<p id="mesaj"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
